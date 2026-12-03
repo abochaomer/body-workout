@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">قوام</string>
+    <string name="reminder_channel_name">تذكير التمارين اليومية</string>
+    <string name="reminder_channel_desc">تنبيهات لطيفة بموعد جلستك الرياضية المنزلية</string>
+</resources>

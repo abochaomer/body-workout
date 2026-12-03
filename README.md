@@ -17,13 +17,13 @@ An eight-week, equipment-free home workout program.
 
 ## Screenshots | صور من التطبيق
 
-<img src="docs/screenshots/ar-1.webp" width="220" alt="">
-<img src="docs/screenshots/ar-2.webp" width="220" alt="">
-<img src="docs/screenshots/ar-3.webp" width="220" alt="">
-<img src="docs/screenshots/ar-4.webp" width="220" alt="">
-<img src="docs/screenshots/ar-5.webp" width="220" alt="">
-<img src="docs/screenshots/ar-6.webp" width="220" alt="">
-<img src="docs/screenshots/ar-7.webp" width="220" alt="">
+<img src="docs/screenshots/ar-1.webp" width="200" alt="">
+<img src="docs/screenshots/ar-2.webp" width="200" alt="">
+<img src="docs/screenshots/ar-3.webp" width="200" alt="">
+<img src="docs/screenshots/ar-4.webp" width="200" alt="">
+<img src="docs/screenshots/ar-5.webp" width="200" alt="">
+<img src="docs/screenshots/ar-6.webp" width="200" alt="">
+<img src="docs/screenshots/ar-7.webp" width="200" alt="">
 
 ---
 
